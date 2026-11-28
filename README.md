@@ -1,6 +1,6 @@
 # Codeyzer Screen — Windows releases
 
-[**screen.codeyzer.com**](https://screen.codeyzer.com) · Turn your Android tablet into a low-latency extra display for your PC.
+[**screen.codeyzer.com**](https://screen.codeyzer.com) · Turn your Android tablet or phone into a low-latency extra display for your PC.
 
 This repository hosts the release binaries of the **Windows app** (the source code is private). Every version is listed with its release notes on the [Releases](../../releases) page.
 
@@ -14,7 +14,7 @@ This repository hosts the release binaries of the **Windows app** (the source co
 
 ## Install
 
-Run `Codeyzer-Screen-Setup.exe` and approve the administrator prompt; the installer sets up its drivers itself. Connect the tablet to the PC with a USB cable; the first time, Windows asks for approval once.
+Run `Codeyzer-Screen-Setup.exe` and approve the administrator prompt; the installer sets up its drivers itself. Connect the device to the PC with a USB cable; the first time, Windows asks for approval once.
 
 **Support:** support@codeyzer.com · **Privacy:** https://screen.codeyzer.com/privacy
 
@@ -22,7 +22,7 @@ Run `Codeyzer-Screen-Setup.exe` and approve the administrator prompt; the instal
 
 # Codeyzer Screen — Windows Sürümleri
 
-[**screen.codeyzer.com**](https://screen.codeyzer.com) · Android tabletinizi düşük gecikmeyle bilgisayarınızın ek ekranı yapın.
+[**screen.codeyzer.com**](https://screen.codeyzer.com) · Android tabletinizi ya da telefonunuzu düşük gecikmeyle bilgisayarınızın ek ekranı yapın.
 
 Bu depo **Windows uygulamasının** yayın binary'lerini barındırır (kaynak kod özeldir). Her sürüm [Releases](../../releases) sayfasında sürüm notlarıyla listelenir.
 
@@ -36,6 +36,6 @@ Bu depo **Windows uygulamasının** yayın binary'lerini barındırır (kaynak k
 
 ## Kurulum
 
-`Codeyzer-Screen-Setup.exe`'yi çalıştır ve yönetici onayını ver; kurucu sürücülerini kendisi kurar. Tableti bilgisayara USB ile bağla; ilk seferde Windows bir kez onay ister.
+`Codeyzer-Screen-Setup.exe`'yi çalıştır ve yönetici onayını ver; kurucu sürücülerini kendisi kurar. Cihazı bilgisayara USB ile bağla; ilk seferde Windows bir kez onay ister.
 
 **Destek:** support@codeyzer.com · **Gizlilik:** https://screen.codeyzer.com/privacy
